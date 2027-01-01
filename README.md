@@ -35,7 +35,7 @@ This project deploys a simple static website using AWS S3. The site is publicly 
 
 S3 website endpoint URL - http://project-bucket-18-11-2026.s3-website-us-east-1.amazonaws.com
 The above URL was later removed after testing to avoid charges.
-![CloudFront OAC 配置](https://github.com/SamuelAyanniyi/project-screenshots/blob/main/cloudfront-oac-config.png?raw=true)
+![Testing](https://github.com/SamuelAyanniyi/screenshots/blob/main/cloud.png?raw=true)
 
 ## Notes
 
