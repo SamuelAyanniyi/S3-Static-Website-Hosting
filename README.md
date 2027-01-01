@@ -36,7 +36,7 @@ This project deploys a simple static website using AWS S3. The site is publicly 
 S3 website endpoint URL - http://project-bucket-18-11-2026.s3-website-us-east-1.amazonaws.com
 The above URL was later removed after testing to avoid charges.
 ![Testing](https://github.com/SamuelAyanniyi/screenshots/blob/main/cloud.png?raw=true)
-![TESTING](../cloud.png)
+![TESTING](cloud.png?raw=true)
 ## Notes
 
 This project was completed following the AWS official documentation for S3 static website hosting.
